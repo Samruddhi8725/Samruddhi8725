@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey, I'm Samruddhi 👋
 
-<!--
-**Samruddhi8725/Samruddhi8725** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Engineering Student  
+☕ Java Developer | 🤖 AI/ML Explorer  
+🧠 DSA & Problem Solving Enthusiast
 
-Here are some ideas to get you started:
+I love building projects, learning new technologies, and turning ideas into code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech I work with
+Java • Spring Boot • Python • C++ • React • MySQL • MongoDB
+
+### 🚀 Currently
+- Building with Java & Spring Boot
+- Practicing DSA
+- Exploring AI/ML & Data Science
+
+### 📌 Featured Projects
+🔹 Mentoring App  
+🔹 Dynamic Timetable Generator  
+🔹 TrustVerse  
+🔹 AI/ML Projects
+
+✨ Thanks for visiting! Feel free to explore my repositories.
